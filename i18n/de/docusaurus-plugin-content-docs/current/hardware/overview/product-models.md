@@ -14,7 +14,6 @@ In diesem Dokument werden die folgenden Produktmodelle behandelt:
 - SFA1800
 - PFA2000
 - SolidFlex 1200
-- PowerFlex 1200
 - SolidFlex 3000 Hybrid
 - SolidFlex 3000 AC
 - PowerFlex 3000 Hybrid
@@ -39,7 +38,6 @@ Am Beispiel von PowerFlex 3000 Hybrid:
 | PowerFlex 2000           | Lithium-Eisenphosphat-Batterietyp | 2400 W | mit PV-Version |
 | PowerFlex 2000Eco        | Lithium-Eisenphosphat-Batterietyp | 2400 W | ohne PV-Version |
 | SolidFlex 1200           | Halbfestkörper-Batterietyp | 1200 W | mit PV-Version |
-| PowerFlex 1200           | Lithium-Eisenphosphat-Batterietyp | 1200 W | mit PV-Version |
 | SolidFlex 3000 Hybrid    | Halbfestkörper-Batterietyp | 3000 W | mit PV-Version |
 | SolidFlex 3000 AC        | Halbfestkörper-Batterietyp | 3000 W | ohne PV-Version |
 | PowerFlex 3000 Hybrid    | Lithium-Eisenphosphat-Batterietyp | 3000 W | mit PV-Version |

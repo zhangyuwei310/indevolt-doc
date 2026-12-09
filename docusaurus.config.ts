@@ -13,7 +13,7 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    experimental_faster: true,
+    experimental_faster: process.env.INDEVOLT_DEV_WEBPACK !== "1",
   },
 
   // Set the production url of your site here
@@ -68,6 +68,32 @@ const config: Config = {
       {
         docs: {
           sidebarPath: "./sidebars.ts",
+          async sidebarItemsGenerator({item, docs, defaultSidebarItemsGenerator, ...args}) {
+            if (item.dirName !== "hardware/quick-start") {
+              return defaultSidebarItemsGenerator({item, docs, ...args});
+            }
+
+            const id = "hardware/quick-start";
+            const quickStart = docs.find((doc) => doc.id === id);
+            if (quickStart?.title !== "快速上手") {
+              return [{type: "doc", id}];
+            }
+
+            const href = "/zh/docs/hardware/quick-start";
+            return [{
+              type: "category",
+              label: "快速上手",
+              collapsible: true,
+              collapsed: false,
+              link: {type: "doc", id},
+              items: [
+                {type: "link", label: "BK1600 系列", href: href + "#quick-start-bk1600"},
+                {type: "link", label: "1200 系列", href: href + "#quick-start-1200"},
+                {type: "link", label: "2000 / 3000 系列", href: href + "#quick-start-2000-3000"},
+                {type: "link", label: "3600 系列（待售）", href: href + "#quick-start-3600"},
+              ],
+            }];
+          },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl: "https://github.com/INDEVOLT/indevolt-doc/tree/main",
