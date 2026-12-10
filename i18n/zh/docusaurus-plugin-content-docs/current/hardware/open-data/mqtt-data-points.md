@@ -2849,7 +2849,7 @@ description: 介绍 INDEVOLT MQTT 消息中的数据点定义、数据类型及�
     <td>V</td>
     <td>Batt Cell1 V-MB</td>
     <td></td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>1200 系列/2000 系列/3000 系列</td>
   </tr>
   <tr>
     <td>9011</td>
@@ -2858,7 +2858,7 @@ description: 介绍 INDEVOLT MQTT 消息中的数据点定义、数据类型及�
     <td>V</td>
     <td>Batt Cell2 V-MB</td>
     <td></td>
-    <td>PG1200Series/PG2000Series/PG3000Series</td>
+    <td>1200 系列/2000 系列/3000 系列</td>
   </tr>
   <tr>
     <td>9016</td>

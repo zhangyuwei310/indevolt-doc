@@ -1,16 +1,16 @@
 ---
-title: PG3600Series
-description: PG3600Series 固件版本记录
+title: 3600 系列
+description: 3600 系列固件版本记录
 ---
 
-# PG3600Series
+# 3600 系列
 
 :::info[适用范围]
 本页适用于以下 3600 系列机型。
 
 **SolidFlex 3600（待售）、SolidFlex 3600 AC（待售）、PowerFlex 3600（待售）、PowerFlex 3600 Pro（待售）、SolidFlex 3600 Pro（待售）**
 
-固件包内含 CMS、Pfile、EMS、PCS、BMS MB、DCDC MB 等各模块固件，各模块版本独立更新，请按需查询相关内容。PG3600Series 与 PG3000Series 的 CMS 和 Pfile 固件模块相同。
+固件包内含 CMS、Pfile、EMS、PCS、BMS MB、DCDC MB 等各模块固件，各模块版本独立更新，请按需查询相关内容。3600 系列与 3000 系列的 CMS 和 Pfile 固件模块相同。
 :::
 
 ### CMS

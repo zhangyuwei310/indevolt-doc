@@ -1,9 +1,9 @@
 ---
-title: PG3000Series
-description: PG3000Series 固件版本记录
+title: 3000 系列
+description: 3000 系列固件版本记录
 ---
 
-# PG3000Series
+# 3000 系列
 
 :::info[适用范围]
 本固件按产品系列发布，不以单个型号命名。同一系列内的以下型号共用同一套固件：
