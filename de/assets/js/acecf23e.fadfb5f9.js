@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunktest_site=self.webpackChunktest_site||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/indevolt-doc/de/blog","blogTitle":"Blog","authorsListPath":"/indevolt-doc/de/blog/authors"}')}}]);
