@@ -1,9 +1,9 @@
 ---
-title: 配件更换
+title: UbiHub配件更换
 description: 更换 WiFi+LAN 模块并迁移设备设置及历史数据。
 ---
 
-# 配件更换
+# UbiHub配件更换
 
 本指南适用于以下型号：
 - PowerFlex 2000

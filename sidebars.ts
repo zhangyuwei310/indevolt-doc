@@ -29,8 +29,32 @@ const sidebars: SidebarsConfig = {
       label: 'Know Your Micro Storage System',
       items: [
         'hardware/overview/product-models',
-        'hardware/overview/system-overview',
-        'hardware/overview/appearance-interface'
+        {
+          type: 'category',
+          collapsed: false,
+          label: '系统组成及原理说明',
+          link: {type: 'doc', id: 'hardware/overview/system-overview'},
+          items: [
+            'hardware/overview/system/system-bk1600',
+            'hardware/overview/system/system-1200',
+            'hardware/overview/system/system-2000',
+            'hardware/overview/system/system-3000',
+            'hardware/overview/system/system-3600-ac',
+          ],
+        },
+        {
+          type: 'category',
+          collapsed: false,
+          label: '设备外观与接口说明',
+          link: {type: 'doc', id: 'hardware/overview/appearance-interface'},
+          items: [
+            'hardware/overview/appearance/appearance-bk1600',
+            'hardware/overview/appearance/appearance-1200',
+            'hardware/overview/appearance/appearance-2000',
+            'hardware/overview/appearance/appearance-3000',
+            'hardware/overview/appearance/appearance-3600-ac',
+          ],
+        },
       ],
     },
     {
@@ -120,7 +144,16 @@ const sidebars: SidebarsConfig = {
             'hardware/open-data/mqtt-data-points',
           ],
         },
-        'hardware/open-data/home-assistant',
+        {
+          type: 'category',
+          collapsed: false,
+          label: 'Home Assistant 集成',
+          link: {type: 'doc', id: 'hardware/open-data/home-assistant'},
+          items: [
+            'hardware/open-data/home-assistant/ha-integration',
+            'hardware/open-data/home-assistant/ha-release-notes',
+          ],
+        },
       ],
     },
     {

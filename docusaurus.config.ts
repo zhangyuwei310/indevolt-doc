@@ -17,10 +17,10 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: "https://docs-indevolt.netlify.app",
+  url: "https://zhangyuwei310.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/",
+  baseUrl: "/indevolt-doc/",
 
   markdown: {
     format: "mdx",
@@ -79,7 +79,7 @@ const config: Config = {
               return [{type: "doc", id}];
             }
 
-            const href = "/zh/docs/hardware/quick-start";
+            const quickStartPath = "/docs/hardware/quick-start";
             return [{
               type: "category",
               label: "快速上手",
@@ -87,10 +87,10 @@ const config: Config = {
               collapsed: false,
               link: {type: "doc", id},
               items: [
-                {type: "link", label: "BK1600 系列", href: href + "#quick-start-bk1600"},
-                {type: "link", label: "1200 系列", href: href + "#quick-start-1200"},
-                {type: "link", label: "2000 / 3000 系列", href: href + "#quick-start-2000-3000"},
-                {type: "link", label: "3600 系列（待售）", href: href + "#quick-start-3600"},
+                {type: "link", label: "BK1600 系列", href: `${quickStartPath}#quick-start-bk1600`},
+                {type: "link", label: "1200 系列", href: `${quickStartPath}#quick-start-1200`},
+                {type: "link", label: "2000 / 3000 系列", href: `${quickStartPath}#quick-start-2000-3000`},
+                {type: "link", label: "3600 系列（待售）", href: `${quickStartPath}#quick-start-3600`},
               ],
             }];
           },

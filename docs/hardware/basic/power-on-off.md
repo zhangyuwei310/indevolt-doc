@@ -21,7 +21,7 @@ You may need to power on the device in the following situations:
 2. Press and hold the power button for about 2 seconds.  
 3. Release the button, and the device will start up with the green indicator light on.  
 4. The blue LED strip will display an animation spreading outward from the center.  
-5. After startup is complete, the LED strip will display the corresponding system status indicator. See [LED Indicators](../overview/appearance-interface.md#led-indicators).
+5. After startup is complete, the LED strip will display the corresponding system status indicator. See [Appearance & Interface](../overview/appearance-interface.md).
 
 ## Power Off
 

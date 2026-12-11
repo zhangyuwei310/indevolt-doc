@@ -518,19 +518,19 @@ article.markdown:has(#indevolt-peak-shaving) blockquote {
 
 /* On the Chinese quick-start page, highlight the linked section in the sidebar. */
 body[data-quick-start-section]
-  .menu__list-item-collapsible--active:has(> a[href$="/zh/docs/hardware/quick-start"]) {
+  .menu__list-item-collapsible--active:has(> a[href$="/hardware/quick-start"]) {
   background: transparent;
 }
 
 body[data-quick-start-section]
-  .menu__list-item-collapsible > a[href$="/zh/docs/hardware/quick-start"] {
+  .menu__list-item-collapsible > a[href$="/hardware/quick-start"] {
   color: var(--ifm-menu-color);
 }
 
-body[data-quick-start-section="quick-start-bk1600"] .menu__link[href$="/zh/docs/hardware/quick-start#quick-start-bk1600"],
-body[data-quick-start-section="quick-start-1200"] .menu__link[href$="/zh/docs/hardware/quick-start#quick-start-1200"],
-body[data-quick-start-section="quick-start-2000-3000"] .menu__link[href$="/zh/docs/hardware/quick-start#quick-start-2000-3000"],
-body[data-quick-start-section="quick-start-3600"] .menu__link[href$="/zh/docs/hardware/quick-start#quick-start-3600"] {
+body[data-quick-start-section="quick-start-bk1600"] .menu__link[href$="/hardware/quick-start#quick-start-bk1600"],
+body[data-quick-start-section="quick-start-1200"] .menu__link[href$="/hardware/quick-start#quick-start-1200"],
+body[data-quick-start-section="quick-start-2000-3000"] .menu__link[href$="/hardware/quick-start#quick-start-2000-3000"],
+body[data-quick-start-section="quick-start-3600"] .menu__link[href$="/hardware/quick-start#quick-start-3600"] {
   color: var(--ifm-menu-color-active);
   background: var(--ifm-menu-color-background-active);
 }

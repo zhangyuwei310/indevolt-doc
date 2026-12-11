@@ -50,21 +50,25 @@ If the device firmware version is lower than the minimum version listed in the t
   </thead>
   <tbody>
     <tr>
-      <td>Micro Storage</td>
-      <td>
-        SolidFlex 2000<br />
-        PowerFlex 2000<br />
-        SolidFlex 2000 Eco<br />
-        PowerFlex 2000 Eco<br />
-        PowerFlex 3000 Hybrid<br />
-        PowerFlex 3000 AC<br />
-        SolidFlex 3000 Hybrid<br />
-        SolidFlex 3000 AC
-      </td>
-      <td>
-        CMS: V1406.07.002B<br />
-        Pfile: V0D.00.11
-      </td>
+      <td rowspan="5">Micro Storage</td>
+      <td>BK1600</td>
+      <td>CMS: V1406.0B.1047</td>
+    </tr>
+    <tr>
+      <td>SolidFlex 1200</td>
+      <td>CMS: V140B.09.2035</td>
+    </tr>
+    <tr>
+      <td>SolidFlex 2000<br />PowerFlex 2000<br />SolidFlex 2000 Eco<br />PowerFlex 2000 Eco</td>
+      <td>CMS: V1406.07.002B</td>
+    </tr>
+    <tr>
+      <td>PowerFlex 3000 Hybrid<br />PowerFlex 3000 AC<br />SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC</td>
+      <td>CMS: V140C.09.3038</td>
+    </tr>
+    <tr>
+      <td>SolidFlex 3600 (pre-sale)<br />SolidFlex 3600 AC (pre-sale)<br />PowerFlex 3600 (pre-sale)<br />PowerFlex 3600 Pro (pre-sale)<br />SolidFlex 3600 Pro (pre-sale)</td>
+      <td>CMS: V140C.09.3038</td>
     </tr>
     <tr>
       <td rowspan="2">Smart Meter</td>
@@ -79,6 +83,11 @@ If the device firmware version is lower than the minimum version listed in the t
       <td>IR Reader</td>
       <td>NIR-3</td>
       <td>V1.4.09_R016.082_M0000_0000001E</td>
+    </tr>
+    <tr>
+      <td>P1 Reader</td>
+      <td>P1-2WR</td>
+      <td>V1.4.06_R021.0B2_MP12WR_000000061</td>
     </tr>
   </tbody>
 </table>

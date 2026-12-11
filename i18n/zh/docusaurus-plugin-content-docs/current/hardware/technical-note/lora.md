@@ -48,9 +48,25 @@ LoRa 则专门传输小数据，比如用电量或设备状态。它传输速度
   </tr></thead>
 <tbody>
   <tr>
-    <td>微储</td>
-    <td>SolidFlex 2000<br />PowerFlex 2000<br />SolidFlex 2000 Eco<br />PowerFlex 2000 Eco<br />PowerFlex 3000 Hybrid<br />PowerFlex 3000 AC<br />SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC</td>
-    <td>CMS: V1406.07.002B <br/>Pfile: V0D.00.11</td>
+    <td rowspan="5">微储</td>
+    <td>BK1600</td>
+    <td>CMS: V1406.0B.1047</td>
+  </tr>
+  <tr>
+    <td>SolidFlex 1200</td>
+    <td>CMS: V140B.09.2035</td>
+  </tr>
+  <tr>
+    <td>SolidFlex 2000<br />PowerFlex 2000<br />SolidFlex 2000 Eco<br />PowerFlex 2000 Eco</td>
+    <td>CMS: V1406.07.002B</td>
+  </tr>
+  <tr>
+    <td>PowerFlex 3000 Hybrid<br />PowerFlex 3000 AC<br />SolidFlex 3000 Hybrid<br />SolidFlex 3000 AC</td>
+    <td>CMS: V140C.09.3038</td>
+  </tr>
+  <tr>
+    <td>SolidFlex 3600（待售）<br />SolidFlex 3600 AC（待售）<br />PowerFlex 3600（待售）<br />PowerFlex 3600 Pro（待售）<br />SolidFlex 3600 Pro（待售）</td>
+    <td>CMS: V140C.09.3038</td>
   </tr>
   <tr>
     <td rowspan="2">电表</td>
@@ -65,6 +81,11 @@ LoRa 则专门传输小数据，比如用电量或设备状态。它传输速度
     <td>近红外读表器</td>
     <td>NIR-3</td>
     <td>V1.4.09_R016.082_M0000_0000001E</td>
+  </tr>
+  <tr>
+    <td>P1 读表器</td>
+    <td>P1-2WR</td>
+    <td>V1.4.06_R021.0B2_MP12WR_000000061</td>
   </tr>
 </tbody>
 </table>
