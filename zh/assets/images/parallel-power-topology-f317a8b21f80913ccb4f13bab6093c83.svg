@@ -1,6 +1,6 @@
 <svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="716" viewBox="0 0 1200 716" font-family="Microsoft YaHei, PingFang SC, sans-serif">
 <title>并机功率调节总拓扑图</title>
-<desc>主机直接或通过 P1 读表器获取电表读数。主机的 EMS 负责并机功率分配和本机功率控制。主机向从机下发功率指令，从机反馈运行数据。每台微储的 EMS 向本机 PCS 发送功率指令。</desc>
+<desc>主机直接获取电表读数。主机的 EMS 负责并机功率分配和本机功率控制。主机向从机下发功率指令，从机反馈运行数据。每台微储的 EMS 向本机 PCS 发送功率指令。</desc>
 <rect width="1200" height="716" fill="#f8f8f9"/>
 <marker id="m0" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#222222"/></marker>
 <marker id="m1" markerWidth="6" markerHeight="6" refX="5.8" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#222222"/></marker>
@@ -70,12 +70,6 @@
 </g>
 <path d="M187 97V375H410" fill="none" stroke="#222222" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0)" stroke-dasharray="6 5"/>
 <text x="128" y="174" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">直接读取</text>
-<path d="M310 97V211" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#m0)" stroke-dasharray="6 5"/>
-<text x="369" y="174" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">数据推送</text>
-<path d="M310 271V375" fill="none" stroke="#222222" stroke-width="2" marker-end="url(#m0)" stroke-dasharray="6 5"/>
-<rect x="252" y="211" width="138" height="60" rx="5" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
-<text x="321" y="237" text-anchor="middle" font-size="19" font-weight="500" fill="#222222">P1 读表器</text>
-<text x="321" y="260" text-anchor="middle" font-size="17" font-weight="500" fill="#222222">（可选）</text>
 <text x="248" y="409" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">获取电表读数</text>
 <path d="M439 345V175H689" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m1)" stroke-dasharray="6 5"/>
 <path d="M689 205H479V345" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m2)" stroke-dasharray="2 5"/>
@@ -85,8 +79,5 @@
 <path d="M689 575H439V405" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#m2)" stroke-dasharray="2 5"/>
 <text x="569" y="530" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">下发功率指令</text>
 <text x="569" y="605" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">反馈运行数据</text>
-<text x="182" y="477" text-anchor="middle" font-size="22" font-weight="500" fill="#222222">电表数据接入方式</text>
-<text x="182" y="516" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">根据电表型号选择直连</text>
-<text x="182" y="546" text-anchor="middle" font-size="20" font-weight="500" fill="#222222">或通过 P1 读表器接入</text>
 <rect x="248" y="645" width="704" height="55" rx="15" fill="none" stroke="#aaa" stroke-dasharray="4 5"/><g font-size="21" fill="#222"><path d="M282 673h70" stroke="#f8630b" stroke-width="3"/><text x="367" y="680">交流线缆</text><path d="M490 673h70" stroke="#222" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#m1)"/><text x="575" y="680">读数与指令</text><path d="M726 673h70" stroke="#222" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#m2)"/><text x="811" y="680">运行数据</text></g>
 </svg>
